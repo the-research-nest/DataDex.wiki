@@ -1,5 +1,3 @@
-## Technical Design
-
 Considering the requirements and functionalities of DataDex, a suitable tech stack for building the extension could be:
 
 ### Front-end:
