@@ -1,4 +1,4 @@
 Welcome to the DataDex wiki!
 
-Useful Docs
-1. [Product requirement docs](./product-requirement-docs)
+1. [Product Docs](./product-requirement-docs)
+2. [Technical Design](./techical-design)
