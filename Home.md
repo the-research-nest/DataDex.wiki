@@ -1,4 +1,4 @@
 Welcome to the DataDex wiki!
 
 Useful Docs
-1. Product requirement doc (version 1)
+1. [Product requirement docs](./product-requirement-docs)
